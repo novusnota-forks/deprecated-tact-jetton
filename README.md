@@ -1,4 +1,4 @@
-# TACT jetton demo
+# DEPRECATED! Use https://github.com/tact-lang/jetton instead.
 
 ![Jetton demo logo](https://ipfs.io/ipfs/QmbPZjC1tuP6ickCCBtoTCQ9gc3RpkbKx7C1LMYQdcLwti)
 
